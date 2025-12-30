@@ -1,0 +1,8 @@
+# Dependencias para ontologia_builder.py
+# Diseñador automatizado de schemas con Gemini Flash
+
+# Google Generative AI (Gemini)
+google-generativeai>=0.8.0
+
+# Variables de entorno
+python-dotenv>=1.0.0

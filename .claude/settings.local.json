@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(ren:*)",
+      "Bash([ -f \"datos/config/proyecto.json\" ])",
+      "Bash([ -f \"datos/.env\" ])",
+      "Bash([ -d \"proyectos\" ])",
+      "Bash(ls:*)",
+      "Bash([ -f \"process_all_pdfs.py\" ])",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash([ -f \"C:\\\\Users\\\\u14527001\\\\downloads\\\\gestor_de_grafos\\\\scripts\\\\ontologia_builder.py\" ])",
+      "Bash(if [ -d \"scripts\" ])",
+      "Bash(then echo \"scripts: existe\")",
+      "Bash(else mkdir scripts)",
+      "Bash(fi)",
+      "Bash(if [ -d \"resultados\" ])",
+      "Bash(then echo \"resultados: existe\")",
+      "Bash(else mkdir resultados)",
+      "Bash(if [ -d \"datos\" ])",
+      "Bash(then echo \"datos: existe\")",
+      "Bash(else mkdir datos)",
+      "Bash(if [ -d \"proyectos/pro01/scripts\" ])",
+      "Bash(else mkdir -p proyectos/pro01/scripts)",
+      "Bash(if [ -d \"proyectos/pro01/resultados\" ])",
+      "Bash(else mkdir -p proyectos/pro01/resultados)",
+      "Bash(if [ -d \"proyectos/pro01/datos\" ])",
+      "Bash(else mkdir -p proyectos/pro01/datos)",
+      "Bash([ -f \"proyectos/pro01/README_OBJETIVO.md\" ])",
+      "Bash([ -f \"resultados/objetivo_validado.md\" ])",
+      "Bash([ -f \"scripts/.env\" ])",
+      "Bash([ -f \"scripts/ontologia_builder.py\" ])",
+      "Bash(chmod:*)",
+      "Bash([ -f \"proyectos/pro01/scripts/README_ONTOLOGIA.md\" ])",
+      "Bash([ -f \"proyectos/pro01/resultados/objetivo_validado.md\" ])",
+      "Bash([ -f \"proyectos/pro01/scripts/.env\" ])",
+      "Bash([ -f \"proyectos/pro01/scripts/ontologia_builder.py\" ])"
+    ]
+  }
+}

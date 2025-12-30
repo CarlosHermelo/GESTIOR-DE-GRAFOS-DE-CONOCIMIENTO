@@ -1,0 +1,391 @@
+{
+  "nodos": [
+    {
+      "label": "Normativa",
+      "propiedades": [
+        {
+          "nombre": "id_normativa",
+          "tipo": "String"
+        },
+        {
+          "nombre": "nombre",
+          "tipo": "String"
+        },
+        {
+          "nombre": "tipo_norma",
+          "tipo": "String"
+        },
+        {
+          "nombre": "descripcion",
+          "tipo": "String"
+        },
+        {
+          "nombre": "fecha_emision",
+          "tipo": "Date"
+        },
+        {
+          "nombre": "estado",
+          "tipo": "String"
+        },
+        {
+          "nombre": "area_tematica",
+          "tipo": "String"
+        },
+        {
+          "nombre": "ambito",
+          "tipo": "String"
+        },
+        {
+          "nombre": "es_principal",
+          "tipo": "Boolean"
+        }
+      ],
+      "clave": "id_normativa"
+    },
+    {
+      "label": "Estructura",
+      "propiedades": [
+        {
+          "nombre": "id_estructura",
+          "tipo": "String"
+        },
+        {
+          "nombre": "nombre",
+          "tipo": "String"
+        }
+      ],
+      "clave": "id_estructura"
+    },
+    {
+      "label": "UnidadOrganizativa",
+      "propiedades": [
+        {
+          "nombre": "nombre",
+          "tipo": "String"
+        },
+        {
+          "nombre": "nivel",
+          "tipo": "String"
+        },
+        {
+          "nombre": "tipo",
+          "tipo": "String"
+        }
+      ],
+      "clave": "nombre"
+    },
+    {
+      "label": "Responsabilidad",
+      "propiedades": [
+        {
+          "nombre": "descripcion",
+          "tipo": "String"
+        }
+      ],
+      "clave": "descripcion"
+    },
+    {
+      "label": "Accion",
+      "propiedades": [
+        {
+          "nombre": "descripcion",
+          "tipo": "String"
+        },
+        {
+          "nombre": "categoria",
+          "tipo": "String"
+        }
+      ],
+      "clave": "descripcion"
+    },
+    {
+      "label": "Prestacion",
+      "propiedades": [
+        {
+          "nombre": "codigo_prestacion",
+          "tipo": "String"
+        },
+        {
+          "nombre": "nombre",
+          "tipo": "String"
+        },
+        {
+          "nombre": "tipo",
+          "tipo": "String"
+        },
+        {
+          "nombre": "version",
+          "tipo": "String"
+        }
+      ],
+      "clave": "codigo_prestacion"
+    },
+    {
+      "label": "Requisito",
+      "propiedades": [
+        {
+          "nombre": "descripcion",
+          "tipo": "String"
+        }
+      ],
+      "clave": "descripcion"
+    },
+    {
+      "label": "Afiliado",
+      "propiedades": [
+        {
+          "nombre": "categoria",
+          "tipo": "String"
+        }
+      ],
+      "clave": "categoria"
+    },
+    {
+      "label": "Prestador",
+      "propiedades": [
+        {
+          "nombre": "nombre_fantasia",
+          "tipo": "String"
+        },
+        {
+          "nombre": "cuit",
+          "tipo": "String"
+        }
+      ],
+      "clave": "cuit"
+    },
+    {
+      "label": "Vigencia",
+      "propiedades": [
+        {
+          "nombre": "fecha_inicio",
+          "tipo": "Date"
+        },
+        {
+          "nombre": "fecha_fin",
+          "tipo": "Date"
+        }
+      ],
+      "clave": "fecha_inicio"
+    },
+    {
+      "label": "Carencia",
+      "propiedades": [
+        {
+          "nombre": "tipo",
+          "tipo": "String"
+        },
+        {
+          "nombre": "dias",
+          "tipo": "Integer"
+        }
+      ],
+      "clave": "tipo"
+    },
+    {
+      "label": "Evidencia",
+      "propiedades": [
+        {
+          "nombre": "archivo_fuente",
+          "tipo": "String"
+        },
+        {
+          "nombre": "hash_documento",
+          "tipo": "String"
+        },
+        {
+          "nombre": "pagina",
+          "tipo": "Integer"
+        }
+      ],
+      "clave": "hash_documento"
+    },
+    {
+      "label": "Parametro",
+      "propiedades": [
+        {
+          "nombre": "nombre",
+          "tipo": "String"
+        },
+        {
+          "nombre": "valor",
+          "tipo": "String"
+        },
+        {
+          "nombre": "unidad_medida",
+          "tipo": "String"
+        }
+      ],
+      "clave": "nombre"
+    },
+    {
+      "label": "ContenidoClausula",
+      "propiedades": [
+        {
+          "nombre": "id_clausula",
+          "tipo": "String"
+        },
+        {
+          "nombre": "texto_original",
+          "tipo": "String"
+        },
+        {
+          "nombre": "orden",
+          "tipo": "Integer"
+        },
+        {
+          "nombre": "estado_legal",
+          "tipo": "String"
+        }
+      ],
+      "clave": "id_clausula"
+    }
+  ],
+  "relaciones": [
+    {
+      "origen": "Normativa",
+      "tipo": "APRUEBA",
+      "destino": "Estructura"
+    },
+    {
+      "origen": "Normativa",
+      "tipo": "DEROGA",
+      "destino": "Normativa"
+    },
+    {
+      "origen": "Normativa",
+      "tipo": "SE_BASA_EN",
+      "destino": "Normativa"
+    },
+    {
+      "origen": "Normativa",
+      "tipo": "CITA_A",
+      "destino": "Normativa"
+    },
+    {
+      "origen": "Normativa",
+      "tipo": "REGULA",
+      "destino": "Prestacion"
+    },
+    {
+      "origen": "Normativa",
+      "tipo": "MODIFICA",
+      "destino": "Prestacion"
+    },
+    {
+      "origen": "Normativa",
+      "tipo": "ESTABLECE",
+      "destino": "Requisito"
+    },
+    {
+      "origen": "Normativa",
+      "tipo": "SUJETA_A",
+      "destino": "Vigencia"
+    },
+    {
+      "origen": "Normativa",
+      "tipo": "EMITIDA_POR",
+      "destino": "UnidadOrganizativa"
+    },
+    {
+      "origen": "Normativa",
+      "tipo": "DEFINE_ACCION",
+      "destino": "Accion"
+    },
+    {
+      "origen": "Normativa",
+      "tipo": "CONTIENE",
+      "destino": "ContenidoClausula"
+    },
+    {
+      "origen": "Normativa",
+      "tipo": "CONFLICTO_CON",
+      "destino": "Normativa"
+    },
+    {
+      "origen": "Estructura",
+      "tipo": "DEFINE",
+      "destino": "Responsabilidad"
+    },
+    {
+      "origen": "UnidadOrganizativa",
+      "tipo": "ASIGNADA_A",
+      "destino": "Responsabilidad"
+    },
+    {
+      "origen": "UnidadOrganizativa",
+      "tipo": "SUPERVISA",
+      "destino": "UnidadOrganizativa"
+    },
+    {
+      "origen": "UnidadOrganizativa",
+      "tipo": "EJECUTA",
+      "destino": "Accion"
+    },
+    {
+      "origen": "UnidadOrganizativa",
+      "tipo": "GESTIONA",
+      "destino": "Prestacion"
+    },
+    {
+      "origen": "UnidadOrganizativa",
+      "tipo": "ATIENDE",
+      "destino": "Afiliado"
+    },
+    {
+      "origen": "Accion",
+      "tipo": "VALIDA",
+      "destino": "Requisito"
+    },
+    {
+      "origen": "Prestacion",
+      "tipo": "ESTABLECE",
+      "destino": "Carencia"
+    },
+    {
+      "origen": "Prestacion",
+      "tipo": "SUJETA_A",
+      "destino": "Vigencia"
+    },
+    {
+      "origen": "Prestacion",
+      "tipo": "TIENE_PARAMETRO",
+      "destino": "Parametro"
+    },
+    {
+      "origen": "Prestador",
+      "tipo": "SUMINISTRA",
+      "destino": "Prestacion"
+    },
+    {
+      "origen": "Requisito",
+      "tipo": "APLICA_A",
+      "destino": "Prestacion"
+    },
+    {
+      "origen": "Evidencia",
+      "tipo": "RESPALDA",
+      "destino": "Normativa"
+    },
+    {
+      "origen": "Evidencia",
+      "tipo": "RESPALDA",
+      "destino": "Prestacion"
+    },
+    {
+      "origen": "ContenidoClausula",
+      "tipo": "ESPECIFICA",
+      "destino": "Parametro"
+    },
+    {
+      "origen": "ContenidoClausula",
+      "tipo": "REFIERE_A",
+      "destino": "Prestacion"
+    },
+    {
+      "origen": "ContenidoClausula",
+      "tipo": "CONFLICTO_CON",
+      "destino": "ContenidoClausula"
+    }
+  ]
+}

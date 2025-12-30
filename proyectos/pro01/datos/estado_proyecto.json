@@ -1,0 +1,35 @@
+{
+  "fases_completadas": [
+    {
+      "fase": "objetivo",
+      "fecha": "2025-12-26T14:42:52.610999",
+      "output": "resultados/objetivo_validado.md",
+      "proveedor": "google",
+      "modelo_usado": "gemini-3-flash-preview",
+      "accion": "modificado",
+      "version_anterior": "resultados/objetivo_validado_20251226_144252.md"
+    }
+  ],
+  "nombre_proyecto": "pro01",
+  "tipo_proyecto": "PDF",
+  "dominio": "healthcare",
+  "fase_actual": "objetivo_definido",
+  "objetivo": {
+    "descripcion": "consultar las normativas de pami y determinar si tienen inconsistentcia con las prestaciones que la acompañana",
+    "entidades": [
+      "Normativa",
+      "Prestación",
+      "Resolución",
+      "Requisito",
+      "Vigencia",
+      "TipoDeCarencia"
+    ],
+    "preguntas": [
+      "¿Qué normativas contradicen los requisitos de acceso a la prestación X?",
+      "¿Existen prestaciones que no tienen una normativa de respaldo vigente?",
+      "¿Qué resoluciones de PAMI modifican los términos de la prestación Y?"
+    ]
+  },
+  "ruta_fuente": "./contexto_dominio/",
+  "ultima_actualizacion": "2025-12-26T14:42:52.610989"
+}

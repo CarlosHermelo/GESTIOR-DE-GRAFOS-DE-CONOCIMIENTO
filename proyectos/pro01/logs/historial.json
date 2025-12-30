@@ -1,0 +1,34 @@
+{
+  "proyecto": "pro01",
+  "tipo": "TEXTO",
+  "fecha_inicio": "2025-12-26T02:25:48",
+  "acciones": [
+    {
+      "tipo": "fase_completada",
+      "fase": "objetivo",
+      "nombre": "Definición del Objetivo",
+      "agente": "objetivo",
+      "timestamp": "2025-12-26T02:33:43",
+      "resultado": "resultados/objetivo_validado.md",
+      "detalles": {
+        "dominio": "healthcare",
+        "rules_as_tests": "desactivado"
+      }
+    },
+    {
+      "tipo": "fase_completada",
+      "fase": "schema",
+      "nombre": "Diseño de Schema Ontológico",
+      "agente": "ontologia_txt",
+      "timestamp": "2025-12-26T02:45:00",
+      "resultado": "resultados/schema_ontologia_validado.json",
+      "detalles": {
+        "nodos": 5,
+        "relaciones": 7,
+        "relacion_critica": "CONTRADICE",
+        "archivos_analizados": 1,
+        "version_schema": "1.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "proyectos": [
+    {
+      "nombre": "pro01",
+      "tipo": "TEXTO",
+      "tipo_texto": "PDF",
+      "fecha_creacion": "2025-12-26T02:25:48",
+      "ultima_actualizacion": "2025-12-26T02:45:00",
+      "objetivo": "Construir un grafo de conocimiento que integre normativas y prestaciones de PAMI, permitiendo identificar qué normativas regulan cada tipo de prestación, detectar normativas contradictorias y prestaciones sin normativa vigente.",
+      "fase_actual": "ingesta",
+      "fases_completadas": [
+        {
+          "fase": "objetivo",
+          "nombre": "Definición del Objetivo",
+          "agente": "objetivo",
+          "timestamp": "2025-12-26T02:33:43",
+          "resultado": "resultados/objetivo_validado.md",
+          "estado": "completado"
+        },
+        {
+          "fase": "schema",
+          "nombre": "Diseño de Schema Ontológico",
+          "agente": "ontologia_txt",
+          "timestamp": "2025-12-26T02:45:00",
+          "resultado": "resultados/schema_ontologia_validado.json",
+          "estado": "completado"
+        }
+      ]
+    }
+  ]
+}

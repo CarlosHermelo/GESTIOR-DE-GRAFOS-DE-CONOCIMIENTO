@@ -1,0 +1,12 @@
+# Dependencias para objetivo_generator.py
+# Instalar con: pip install -r requirements_objetivo.txt
+
+python-dotenv==1.0.0
+
+# Solo instalar UNO de los siguientes según tu PROVEEDOR en .env:
+
+# Si PROVEEDOR=google:
+google-generativeai>=0.3.0
+
+# Si PROVEEDOR=openai:
+# openai>=1.0.0
